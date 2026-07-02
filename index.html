@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Cheese Jump</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c"></canvas>
+
+  <div id="topbar">
+    <div class="pill">Cheese Jump</div>
+  </div>
+
+  <div id="jumpScore" aria-label="Platform score">0</div>
+
+  <div id="xpUI" aria-label="Progress to next level">
+    <div id="xpTrack"><div id="xpBar"></div></div>
+    <div id="xpNote">Level 1: 0–25 XP</div>
+  </div>
+
+
+  <div id="ui">
+    <div id="button">
+      <div>Hold to charge • Release to jump</div>
+      <div class="hint">Spacebar works too</div>
+    </div>
+  </div>
+
+  <div id="error" hidden></div>
+
+  <div id="deathModal" hidden>
+    <div class="deathCard">
+      <div class="deathTitle">Flash in the pan</div>
+      <div class="deathBody">Good try but you need to last longer next time.</div>
+      <button id="restartBtn" type="button">Try again</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/world.js"></script>
+<script src="js/player.js"></script>
+<script src="js/input.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
